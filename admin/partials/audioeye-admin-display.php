@@ -13,7 +13,6 @@
  */
 
   $_nonce = wp_create_nonce( 'my_post_form_nonce' );
-
   $options = get_option('audioeye_config', array());
   $site_hash = $options['site_hash'];
 ?>

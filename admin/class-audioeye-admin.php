@@ -63,12 +63,22 @@ class Audioeye_Admin {
 	}
 
 	public function post_first() {
+		if ( !isset($_POST['nonce']) ) {
+			exit;
+		}
+	
+		$nonce = sanitize_text_field( wp_unslash( $_POST['nonce'] ) );
+	
+		if ( !isset( $nonce ) || !wp_verify_nonce( $nonce, 'ajax-nonce' ) ) {
+			die( 'Nonce validation failed.');
+		}
+
 		if (!isset($_POST['site_hash'])) {
 			exit;
 		}
 
 		update_option('audioeye_config', array(
-			'site_hash' => sanitize_text_field( $_POST['site_hash'] )
+			'site_hash' => sanitize_text_field( wp_unslash( $_POST['site_hash'] ) )
 		));
 
 		exit;
@@ -116,7 +126,8 @@ class Audioeye_Admin {
 		 * class.
 		 */
 		$params = array(
-			'ajaxurl' => admin_url('admin-ajax.php')
+			'ajaxurl' => admin_url('admin-ajax.php'),
+			'nonce' => wp_create_nonce('ajax-nonce')
 		);
 
 		wp_enqueue_script( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'js/audioeye-admin.js', array( 'jquery' ), $this->version, false );
