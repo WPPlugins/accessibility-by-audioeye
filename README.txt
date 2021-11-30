@@ -4,7 +4,7 @@ Donate link: www.audioeye.com
 Tags: accessibility, wcag, ada, compliance, monitoring
 Requires at least: 5.1
 Tested up to: 5.8
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -36,7 +36,7 @@ Features available in AudioEye custom plans:
 - Premium Support
 - Custom Training
 
-https://vimeo.com/542317113
+https://vimeo.com/604144883
 
 == Installation ==
 
