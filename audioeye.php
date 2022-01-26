@@ -9,13 +9,13 @@
  * that starts the plugin.
  *
  * @link              www.audioeye.com
- * @since             1.0.47
+ * @since             1.0.44
  * @package           AudioEye
  *
  * @wordpress-plugin
  * Plugin Name:       Accessibility by Audioeye
  * Description:       AudioEye automatically finds and fixes common accessibility issues on your site. This plugin provides an easy way to install AudioEye’s accessibility solution on WordPress.
- * Version:           1.0.47
+ * Version:           1.0.44
  * Author:            AudioEye
  * Author URI:        www.audioeye.com
  * License:           GPL-2.0+
@@ -29,13 +29,26 @@ if ( ! defined( 'WPINC' ) ) {
 	die;
 }
 
-define( 'AUDIOEYE_VERSION', '1.0.47' );
+/**
+ * Currently plugin version.
+ * Start at version 1.0.0 and use SemVer - https://semver.org
+ * Rename this for your plugin and update it as you release new versions.
+ */
+define( 'AUDIOEYE_VERSION', '1.0.44' );
 
+/**
+ * The code that runs during plugin activation.
+ * This action is documented in includes/class-audioeye-activator.php
+ */
 function activate_audioeye() {
 	require_once plugin_dir_path( __FILE__ ) . 'includes/class-audioeye-activator.php';
 	Audioeye_Activator::activate();
 }
 
+/**
+ * The code that runs during plugin deactivation.
+ * This action is documented in includes/class-audioeye-deactivator.php
+ */
 function deactivate_audioeye() {
 	require_once plugin_dir_path( __FILE__ ) . 'includes/class-audioeye-deactivator.php';
 	Audioeye_Deactivator::deactivate();
@@ -44,6 +57,10 @@ function deactivate_audioeye() {
 register_activation_hook( __FILE__, 'activate_audioeye' );
 register_deactivation_hook( __FILE__, 'deactivate_audioeye' );
 
+/**
+ * The core plugin class that is used to define internationalization,
+ * admin-specific hooks, and public-facing site hooks.
+ */
 require plugin_dir_path( __FILE__ ) . 'includes/class-audioeye.php';
 
 /**
