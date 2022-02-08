@@ -4,7 +4,7 @@ Donate link: www.audioeye.com
 Tags: accessibility, wcag, ada, compliance, monitoring
 Requires at least: 5.1
 Tested up to: 5.8
-Stable tag: 1.0.44
+Stable tag: 1.0.45
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,15 +14,15 @@ AudioEye automatically finds and fixes common accessibility issues on your site.
 
 AudioEye's patented technology tests for over 400 accessibility and compliance issues, and fixes many of them automatically, reducing the time to make content accessible.
 
-You will get your first AudioEye Accessibility Score the moment you install AudioEye on your site. From then on, AudioEye monitors your site for new issues with every site visitor, detecting and fixing hundreds of errors in seconds.
+You will get your first AudioEye Accessibility Score the moment you install AudioEye on your site. From then on, AudioEye monitors your site for new issues with every site visitor, detecting and fixing hundreds of errors, while also providing you with a reporting dashboard that identifies what we cannot fix and needs your attention.
 
-Technology can't do it alone. AudioEye has a team of certified accessibility experts who can help you throughout your accessibility journey. If a lawsuit occurs, AudioEye is here to support you every step of the way.
+Technology can’t do it alone. With advanced plans, AudioEye has a team of certified accessibility experts who can help you throughout your accessibility journey. For those issues that we cannot fix automatically, we show you what the issue is, and how to address it on your site. If a lawsuit occurs, AudioEye is here to support you every step of the way.
 
 Note: Use of the AudioEye plugin requires an active subscription to an AudioEye Plan. See pricing [here](https://www.audioeye.com/plans-and-pricing). A link to sign up for a new account is presented during the plugin activation process. To log into an existing AudioEye account, you will need to provide your AudioEye Site ID. 
 
 Features included in all AudioEye base plans:
 
-- Compliance with ADA, Sec 508, AODA & more, using WCAG 2.1 AA
+- Path to compliance with ADA, Sec 508, AODA & more, using WCAG 2.1 AA
 - AudioEye Trusted Certification​
 - Usability toolbar with 24/7 Helpdesk​
 - Suite of AI-Powered Tests & Fixes​
@@ -36,15 +36,14 @@ Features available in AudioEye custom plans:
 - Premium Support
 - Custom Training
 
-https://vimeo.com/604144883
+https://vimeo.com/542317113
 
 == Installation ==
 
 You can easily install the AudioEye plugin from your WordPress admin area by searching ‘audioeye’ and following the prompts. You can also install the AudioEye plugin manually:
 1. Download the plugin’s zip file, extract the contents, and upload them to your wp-content/plugins folder.
 2. Login to your WordPress dashboard. Activate the AudioEye plugin through the 'Plugins' menu.
-3. Within the AudioEye plugin dashboard, create an AudioEye account, or login to an existing account. 
-
+3. Within the AudioEye plugin dashboard, create an AudioEye account or login to an existing account. 
 
 == Frequently Asked Questions ==
 
@@ -66,13 +65,9 @@ As smart as artificial intelligence has become, it simply cannot do everything t
  
 Wrong. A toolbar generally enhances usability for your visitors. They can change things like color contrast, the size of the cursor, font, font size, and more. Making your digital content accessible to an individual with an assistive technology, like a screen reader, requires back-end work.
 
-With AudioEye, we find and fix your accessibility errors on your behalf and certify your compliance. Oh, and we also provide a toolbar!
+With AudioEye, we automatically find and fix the majority of common accessibility errors while providing reporting on which issues need to be addressed directly. Oh, and we also provide a toolbar!
 
 [Read Our Blog: Toolbars, Overlays & Testing: Demystifying The Tech Behind Online Accessibility](https://www.audioeye.com/post/toolbars-verlays-and-testing-demystifying-the-tech-behind-online-accessibility)
-
-= Do you do the work to make my site accessible or do I? =
- 
-The beauty of AudioEye is that our certified team of experts does all of the work. Simply install AudioEye onto your site and our team and technology take over. You're protected on day one, and we continuously monitor and fix accessibility issues on your site to ensure your ongoing compliance.
 
 == Screenshots ==
 
