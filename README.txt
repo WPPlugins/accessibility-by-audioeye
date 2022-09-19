@@ -3,8 +3,8 @@ Contributors: netopsae
 Donate link: www.audioeye.com
 Tags: accessibility, wcag, ada, compliance, monitoring
 Requires at least: 5.1
-Tested up to: 5.8
-Stable tag: 1.0.46
+Tested up to: 6.0
+Stable tag: 1.0.47
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
