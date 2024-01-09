@@ -9,13 +9,13 @@
  * that starts the plugin.
  *
  * @link              www.audioeye.com
- * @since             1.0.4
+ * @since             1.0.5
  * @package           AudioEye
  *
  * @wordpress-plugin
  * Plugin Name:       Accessibility by Audioeye
  * Description:       AudioEye automatically finds and fixes common accessibility issues on your site. This plugin provides an easy way to install AudioEye’s accessibility solution on WordPress.
- * Version:           1.0.4
+ * Version:           1.0.5
  * Author:            AudioEye
  * Author URI:        www.audioeye.com
  * License:           GPL-2.0+
@@ -34,7 +34,7 @@ if ( ! defined( 'WPINC' ) ) {
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define( 'AUDIOEYE_VERSION', '1.0.43' );
+define( 'AUDIOEYE_VERSION', '1.0.5' );
 
 /**
  * The code that runs during plugin activation.
